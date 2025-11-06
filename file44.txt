@@ -1,1 +1,4 @@
-first branch
+This is the first line.
+one: added a new line.
+two: different change on same line.
+
